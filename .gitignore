@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/*.db
+evals/results/
+*.log
+dist/

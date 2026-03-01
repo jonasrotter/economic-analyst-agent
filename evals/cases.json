@@ -1,0 +1,20 @@
+[
+  {
+    "id": "overview",
+    "input": "What economic indicators are covered in this report?",
+    "expectedContains": ["indicator", "data", "section"],
+    "description": "Should provide overview of available economic data"
+  },
+  {
+    "id": "liquidity-query",
+    "input": "What information is available about liquidity and banking metrics?",
+    "expectedContains": ["liquidity", "bank", "data"],
+    "description": "Should answer questions about liquidity topics"
+  },
+  {
+    "id": "interest-rates",
+    "input": "What are the current interest rate trends?",
+    "expectedContains": ["interest", "rate", "data"],
+    "description": "Should provide interest rate analysis"
+  }
+]
